@@ -1,0 +1,171 @@
+HIPERTEXTO
+
+HIPERTEXTO
+Estructura no secuencial que permite enlazar información de 
+diversas fuentes por medio de enlaces asociativos
+El hipertexto es texto que contiene enlaces a otros textos.
+El término fue acuñado por Ted Nelson alrededor de 1965.
+
+
+COMPONENTES MÍNIMOS
+Lexías: diferentes componentes de la estructura. Texto 1, 
+texto 2, etc.
+Nodos - Enlaces - hipervínculos – links: uniones entre 
+lexías
+
+VISIONES
+Texto compuesto de bloques de palabras (o de imágenes) 
+electrónicamente unidos mediante múltiples trayectos, 
+cadenas o recorridos en una textualidad abierta, eternamente 
+inacabada y descrita con términos como enlace, nodo, red, 
+trama y trayecto.
+Roland Barthes
+
+VISIONES
+Las fronteras de un libro nunca están claramente definidas, 
+ya que se encuentra atrapado en un sistema de referencias a 
+otros libros, otros textos, otras frases: es un nodo dentro de 
+una red, una red de referencias
+Michel Foucault 
+
+VISIONES
+Escritura no secuencial, texto que se bifurca, que permite que 
+el lector elija y que se lea mejor en una pantalla interactiva. 
+Serie de bloques de texto conectados entre sí por enlaces 
+que forman diferentes itinerarios para el usuario. Implica un 
+texto compuesto por fragmentos de texto -lo que Barthes
+denomina lexias- y por los enlaces electrónicos que los 
+conectan entre sí.
+Theodor H. Nelson 1965
+
+ANALOGÍAS
+Los enlaces electrónicos 
+unen lexias tanto 
+«externas» a una obra 
+como «internas» y así 
+crean un texto que el 
+lector experimenta como 
+no lineal, multilineal o 
+multisecuencial. 
+Wikipedia: Articulo de Argentina con enlaces internos
+ANALOGÍAS
+Los enlaces electrónicos 
+unen lexias tanto 
+«externas» a una obra 
+como «internas» y así 
+crean un texto que el 
+lector experimenta como 
+no lineal, multilineal o 
+multisecuencial. 
+Wikipedia: Mismo articulo con enlaces externos diferenciados
+
+LEXIA Y NODOS
+Una lexía es una unidad mínima de contenido textual en un 
+hipertexto, un bloque independiente de texto que se conecta 
+a otros bloques a través de enlaces (hipervínculos). El 
+término fue popularizado por Roland Barthes y adaptado por 
+George Landow para describir los fragmentos de texto que 
+forman parte de una red hipertextual.
+
+LEXIA Y NODOS
+• Autocontenida: Tiene sentido completo por sí misma (una 
+frase, un párrafo, una página).
+• Conectada: Está vinculada a otras lexías a través de enlaces, 
+nodos que permiten la navegación.
+• Flexible y modular: Puede ser leída en distintos órdenes, 
+dependiendo de las decisiones del lector.
+• En una narrativa interactiva, cada escena o fragmento de 
+historia sería una lexía.
+
+LEXIA Y NODOS
+Los nodos son los puntos de conexión dentro de una narrativa 
+hipertextual que permiten la navegación entre distintas lexías 
+(fragmentos de texto). Son los lugares donde se bifurca el 
+recorrido del lector, ya que cada nodo contiene enlaces que 
+dirigen hacia otros nodos o lexías.
+
+LEXIA Y NODOS
+• En una narrativa interactiva cada opción que el espectador elige 
+es un nodo.
+• En un videojuego como Her Story, cada palabra clave que el 
+jugador ingresa para buscar videos es un nodo que conecta con 
+diferentes lexías (los videos).
+• En una página web, los hipervínculos que conectan con otras 
+páginas son nodos.
+
+CARECTERÍSTICAS IMPORTANTES
+• Intertextualidad: textos que remiten o se nutren de otros
+• Polifonía: múltiples voces narrativas coexistentes
+• Autorreferencialidad: El hipertexto puede hablar de sí mismo, se 
+expone como artefacto, como estructura visible
+• Simultaneidad: El usuario puede tener múltiples caminos 
+abiertos. El tiempo de lectura no es lineal y los relatos pueden 
+suceder en paralelo.
+
+ANTECEDENTES
+Vannevar Bush en 1945 plantea la necesidad de procesar 
+mecánicamente información. Bush se dio cuenta de que el 
+número de publicaciones ya había «crecido mucho más allá 
+de nuestra capacidad de aprovechar realmente la información 
+acumulada.
+
+ANTECEDENTES
+MEMEX
+Propuesto por Bush en 1930, 
+es un dispositivo en el que 
+una persona guarda sus 
+libros, archivos y 
+comunicaciones, dotado de 
+mecanismos que permiten la 
+consulta con gran rapidez y 
+flexibilidad.
+
+ANTECEDENTES
+MEMEX
+Es un accesorio personal y 
+ampliado de la propia 
+memoria
+
+MODELOS
+HIPERGRAFOS
+Estructura cuyas arista, 
+llamadas hiperaristas, 
+pueden relacionar a 
+cualquier cantidad de 
+vértices, en lugar de 
+solo dos como en el 
+caso de las estructuras 
+comunes.
+
+MODELOS
+REDES DE PETRI
+Estructura con dos tipos 
+de nodos: lugares 
+(circunferencias) y 
+transiciones (segmentos 
+rectos verticales). Estos 
+se unen mediante arcos 
+o flechas
+
+ESTILOS
+
+SINTAGMA Y PARADIGMA
+El hipertexto rompe con la linealidad clásica 
+y habilita múltiples trayectos y sentidos.
+• Eje sintagmático: el recorrido que hace el 
+usuario (el orden del relato).
+• Eje paradigmático: las opciones posibles 
+en cada punto, aquello que no se elige pero 
+que forma parte del universo narrativo.
+
+LECTOR ACTIVO
+En el hipertexto, el lector co-crea la obra. A medida que el 
+lector se mueve por una red de textos, desplaza 
+constantemente el centro, el eje, y por lo tanto el enfoque o 
+principio organizador  En otras palabras, el hipertexto 
+proporciona un sistema que puede centrarse una y otra vez y 
+cuyo centro de atención provisional depende del lector, que 
+se convierte así en un verdadero lector activo.
+
+GRACIAS!
+

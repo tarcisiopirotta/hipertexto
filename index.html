@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hipertexto 3.0 - George P. Landow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="progress-bar" id="progress-bar"></div>
+    
+    <div class="scroll-container">
+        <!-- 1. Título -->
+        <section class="slide" id="slide-1">
+            <div class="content align-center slide-in-up">
+                <h1 class="glitch-text" data-text="HIPERTEXTO 3.0">HIPERTEXTO 3.0</h1>
+                <h2>George P. Landow</h2>
+                <p class="subtitle">Estructuras no secuenciales y la convergencia de la teoría crítica contemporánea y la tecnología.</p>
+                <div class="scroll-indicator">
+                    <span>Desliza para comenzar</span>
+                    <div class="arrow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Definición -->
+        <section class="slide" id="slide-2">
+            <div class="content fade-in">
+                <h2 class="section-title">¿Qué es el Hipertexto?</h2>
+                <div class="card glass">
+                    <p class="highlight">"Estructura no secuencial que permite enlazar información de diversas fuentes por medio de enlaces asociativos."</p>
+                    <p>El hipertexto es texto que contiene enlaces a otros textos. Una lectura que se ramifica y no es lineal.</p>
+                    <p class="author">— Theodor H. Nelson (Acuñado alrededor de 1965)</p>
+                </div>
+                <img src="assets/hipertexto.jpg" width="500" style="display:block; margin: 1.5rem auto 0; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.5); max-width: 100%;">
+            </div>
+        </section>
+
+        <!-- 3. Componentes Mínimos -->
+        <section class="slide" id="slide-3">
+            <div class="content split">
+                <div class="text-side slide-in-left">
+                    <h2 class="section-title">Componentes Mínimos</h2>
+                    <p>Para que exista un hipertexto, necesitamos al menos dos elementos fundamentales:</p>
+                </div>
+                <div class="visual-side slide-in-right">
+                    <div class="concept-box">
+                        <h3>1. Lexías</h3>
+                        <p>Diferentes componentes de la estructura. El texto en sí (Texto 1, Texto 2, etc.).</p>
+                    </div>
+                    <div class="concept-connector"></div>
+                    <div class="concept-box accent">
+                        <h3>2. Nodos / Enlaces</h3>
+                        <p>También llamados hipervínculos o links: las uniones entre lexías.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Visiones (Barthes) -->
+        <section class="slide" id="slide-4">
+            <div class="content fade-in">
+                <h2 class="section-title">Visiones: La textualidad abierta</h2>
+                <blockquote class="quote glass">
+                    <p>"Texto compuesto de bloques de palabras (o de imágenes) electrónicamente unidos mediante múltiples trayectos, cadenas o recorridos en una textualidad abierta, eternamente inacabada y descrita con términos como enlace, nodo, red, trama y trayecto."</p>
+                    <cite>— Roland Barthes</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- 5. Visiones (Foucault & Nelson) -->
+        <section class="slide" id="slide-5">
+            <div class="content split-vertical">
+                <div class="card glass slide-in-left">
+                    <h3 class="author-name">Michel Foucault</h3>
+                    <p>Las fronteras de un libro nunca están claramente definidas,ya que se encuentra atrapado en un
+                        sistema de referencias a otros libros, otros textos, otras frases: es un nodo dentro de una red,
+                        una red de referencias.</p>
+                </div>
+                <div class="card glass slide-in-right">
+                    <h3 class="author-name">Theodor H. Nelson</h3>
+                    <p>Escritura no secuencial, texto que se bifurca, que permite que el lector elija y que se lea mejor
+                        en una pantalla interactiva. Serie de bloques de texto conectados entre sí por enlaces que
+                        forman diferentes itinerarios para el usuario. Implica un texto compuesto por fragmentos de
+                        texto -lo que Barthes denomina lexias- y por los enlaces electrónicos que los conectan entre sí.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Concepto de Lexía -->
+        <section class="slide" id="slide-6">
+            <div class="content fade-in">
+                <h2 class="section-title">Profundizando: La Lexía</h2>
+                <p class="intro-text">Unidad mínima de contenido textual en un hipertexto. Un bloque independiente de texto que se conecta a otros.</p>
+                <div class="grid-3">
+                    <div class="feature-card">
+                        <div class="icon">📦</div>
+                        <h4>Autocontenida</h4>
+                        <p>Tiene sentido completo por sí misma (una frase, un párrafo, una escena).</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">🔗</div>
+                        <h4>Conectada</h4>
+                        <p>Vinculada a otras lexías a través de nodos que permiten la navegación.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">🧩</div>
+                        <h4>Modular</h4>
+                        <p>Puede ser leída en distintos órdenes, dependiendo de las decisiones del lector.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 7. Concepto de Nodo -->
+        <section class="slide" id="slide-7">
+            <div class="content split">
+                <div class="text-side fade-in">
+                    <h2 class="section-title">Profundizando: Los Nodos</h2>
+                    <p>Los puntos de conexión dentro de una narrativa hipertextual que permiten la navegación entre distintas lexías.</p>
+                    <ul class="styled-list">
+                        <li>Son los lugares donde se <strong>bifurca</strong> el recorrido.</li>
+                        <li>En una narrativa interactiva, cada opción es un nodo.</li>
+                        <li>En un videojuego, una palabra clave de búsqueda es un nodo.</li>
+                    </ul>
+                </div>
+                <div class="visual-side scale-in">
+                    <div class="node-animation">
+                        <div class="central-node">Nodo</div>
+                        <div class="orbiting-nodes">
+                            <span class="orbit-node n1">Lexía 1</span>
+                            <span class="orbit-node n2">Lexía 2</span>
+                            <span class="orbit-node n3">Lexía 3</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Analogías -->
+        <section class="slide" id="slide-8">
+            <div class="content fade-in">
+                <h2 class="section-title">Analogías: Interno vs. Externo</h2>
+                <p class="intro-text">Los enlaces electrónicos unen lexías creando una experiencia no lineal, multilineal o multisecuencial.</p>
+                <div class="comparison-panel glass">
+                    <div class="comp-side">
+                        <h3>Enlaces Internos</h3>
+                        <p>Conectan fragmentos dentro de una misma obra (Ej. Artículos relacionados dentro de Wikipedia).</p>
+                    </div>
+                    <div class="comp-divider">VS</div>
+                    <div class="comp-side">
+                        <h3>Enlaces Externos</h3>
+                        <p>Te llevan fuera de la obra original, expandiendo las fronteras del texto hacia toda la red.</p>
+                    </div>
+                    
+                </div>
+                                                <img src="assets/enlaces_1.png" width="500" style="display:block; margin: 1.5rem auto 0; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.5); max-width: 100%;">
+
+            </div>
+        </section>
+
+        <!-- 9. Características Clave -->
+        <section class="slide" id="slide-9">
+            <div class="content">
+                <h2 class="section-title">Características Importantes</h2>
+                <div class="accordion">
+                    <div class="acc-item fade-in" style="--delay: 0.1s">
+                        <h3>Intertextualidad</h3>
+                        <p>Textos que remiten o se nutren de otros textos. La red infinita de referencias.</p>
+                    </div>
+                    <div class="acc-item fade-in" style="--delay: 0.2s">
+                        <h3>Polifonía</h3>
+                        <p>Múltiples voces narrativas que coexisten en el mismo entorno de lectura. Puede haber distintos autores, comentarios de usuarios</p>
+                    </div>
+                    <div class="acc-item fade-in" style="--delay: 0.3s">
+                        <h3>Autorreferencialidad</h3>
+                        <p>El hipertexto puede hablar de sí mismo, se expone como artefacto, como estructura visible.</p>
+                    </div>
+                    <div class="acc-item fade-in" style="--delay: 0.4s">
+                        <h3>Simultaneidad</h3>
+                        <p>El usuario puede tener múltiples caminos abiertos. El tiempo de lectura no es lineal (paralelismo).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Antecedentes (Bush) -->
+        <section class="slide" id="slide-10">
+            <div class="content split">
+                <div class="text-side slide-in-left">
+                    <h2 class="section-title">Antecedentes</h2>
+                    <h3>Vannevar Bush (1945)</h3>
+                    <p>Planteó la necesidad de procesar mecánicamente la información. El número de publicaciones ya había crecido más allá de la capacidad humana de aprovecharlas.</p>
+                </div>
+                
+                <div class="visual-side slide-in-right glass p-8">
+                    <div class="year-badge">1945</div>
+                    <p class="highlight">"As we may think"</p>
+                    <p>El origen conceptual de la necesidad de estructurar el conocimiento de forma asociativa, como funciona la mente humana.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. El Memex -->
+        <section class="slide" id="slide-11">
+            <div class="content fade-in">
+                <h2 class="section-title">El Memex (Memory Extension)</h2>
+                <div class="card glass text-center">
+                    <h3 class="gradient-text">Propuesto por Bush en 1930/1945</h3>
+                    <p class="large-text">Un dispositivo (teórico) en el que una persona guarda sus libros, archivos y comunicaciones, dotado de mecanismos que permiten la consulta con gran rapidez y flexibilidad.</p>
+                    <div class="badge">Un accesorio personal y ampliado de la propia memoria.</div>
+                                    <img src="assets/memex.jpg" width="500" style="display:block; margin: 1.5rem auto 0; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.5); max-width: 100%;">
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 12. Modelos -->
+        <section class="slide" id="slide-12">
+            <div class="content fade-in">
+                <h2 class="section-title">Modelos y Estilos Estructurales</h2>
+               
+                    <div class="card glass text-center">
+                        <h3>Hipergrafos</h3>
+                        <p>Estructura en la que las relaciones (hiperaristas) no conectan solo pares de nodos, sino múltiples elementos simultáneamente. En este sentido, extiende el hipertexto al permitir vínculos complejos, multidireccionales y no lineales entre diversos contenidos a la vez.La mayoría de las plataformas digitales operan con grafos simples, sistemas como los hashtags.
+El hipergrafo no es solo una estructura técnica, sino una forma de pensar relaciones complejas en la cultura digital.</p>
+                        <div class="diagram-placeholder hypergraph"></div>
+                       <img src="assets/hypergraph.png" width="500" style="display:block; margin: 1.5rem auto 0; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.5); max-width: 100%;">
+                    <h3>Estilos Estructurales</h3>
+                        <p></p>
+                        <div class="diagram-placeholder hypergraph"></div>
+                       <img src="assets/modelos_hipertexto.png" width="700" style="display:block; margin: 1.5rem auto 0; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.5); max-width: 100%;">
+                    </div>
+                    
+               
+            </div>
+        </section>
+
+        <!-- 13. Sintagma y Paradigma -->
+        <section class="slide" id="slide-13">
+            <div class="content fade-in">
+                <h2 class="section-title">Sintagma y Paradigma</h2>
+                <p class="intro-text">El hipertexto rompe la linealidad clásica habilitando múltiples trayectos.</p>
+                <div class="axis-container">
+                    <div class="axis x-axis">
+                        <h4>Eje Sintagmático</h4>
+                        <p>El recorrido que hace el usuario (el orden del relato temporal).</p>
+                    </div>
+                    <div class="axis y-axis">
+                        <h4>Eje Paradigmático</h4>
+                        <p>Las opciones posibles en cada punto. Lo que no se elige pero existe en el universo narrativo.</p>
+                    </div>
+                                           <img src="assets/paradigma.png" width="500" style="display:block; margin: 1.5rem auto 0; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.5); max-width: 100%;">
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 14. El Lector Activo -->
+        <section class="slide" id="slide-14">
+            <div class="content fade-in">
+                <h2 class="section-title">El Lector Activo</h2>
+                <blockquote class="quote big-quote glass">
+                    <p>"En el hipertexto, el lector co-crea la obra."</p>
+                </blockquote>
+                <p class="large-text mt-2">A medida que el lector se mueve por la red, desplaza constantemente el centro, el eje y el enfoque.</p>
+                <p class="large-text">El sistema depende de un lector que decide hacia dónde dirigir su atención provisional.</p>
+            </div>
+        </section>
+
+        <!-- 15. Cierre -->
+        <section class="slide" id="slide-15">
+            <div class="content align-center fade-in">
+                <h1 class="gradient-text massive">¡GRACIAS!</h1>
+                <p class="subtitle mt-2">El hipertexto no es solo tecnología, es una nueva forma de pensar y estructurar el conocimiento.</p>
+                <button class="nav-btn mt-4" onclick="document.getElementById('slide-1').scrollIntoView({behavior: 'smooth'})">Volver al inicio</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
